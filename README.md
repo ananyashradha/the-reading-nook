@@ -6,6 +6,8 @@ A cozy personal bookshelf to organize, track, and manage your reading journey us
 
 The Reading Nook is a personal book-tracking website designed to help readers organize their reading journey. It provides a simple and aesthetic space to keep track of books, manage reading statuses, and build a personal digital bookshelf.
 
+https://ananyashradha.github.io/the-reading-nook/
+
 ## ✨ Features
 
 - 📖 Add books with title and author.
